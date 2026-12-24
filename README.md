@@ -27,8 +27,8 @@ I live with my wife & two kids in Florida.
 
 ## 📺 Latest videos from [my YouTube channel](https://www.youtube.com/@andrew_connell)
 <!-- VOITANOSYOUTUBE-POST-LIST:START -->
-- Apr 28, 2026 - [🙋‍♂️ Microsoft 365 Full-Stack Developer Monthly Office Hours - April 2026](https://www.youtube.com/watch?v=d0bqexDRZrA)
-- Apr 16, 2026 - [The Developer&#39;s Guide to Declarative Agents for Microsoft 365 Copilot](https://www.youtube.com/watch?v=_ON9PDjjraw)
-- Apr 9, 2026 - [Evaluate your Microsoft 365 Copilot Agent Options](https://www.youtube.com/watch?v=REQlaKCBstk)
-- Feb 25, 2026 - [🙋‍♂️ Microsoft 365 Full-Stack Developer Office Hours: February 2026](https://www.youtube.com/watch?v=jodYC0oN3sI)
-- Feb 10, 2026 - [Everyone talks about chatbots and AI agents for Microsoft Teams, but they’re missing the real opport](https://www.youtube.com/shorts/R7G1s_dmRmk)<!-- VOITANOSYOUTUBE-POST-LIST:END -->
+- Sep 28, 2026 - [Your OnRamp to Microsoft Teams Apps with the Teams Toolkit for VS Code](https://www.youtube.com/watch?v=nzEWzTa7c5s)
+- Sep 28, 2026 - [Debug Production SPFx Bundles with Source Maps &amp; App Insights](https://www.youtube.com/watch?v=dwusYLfXPus)
+- Sep 28, 2026 - [Intro to Customizing Microsoft 365 Copilot with Agents](https://www.youtube.com/watch?v=5Pxq5VY6UpQ)
+- Sep 28, 2026 - [TypeSpec: A Better Option for Microsoft 365 Copilot Declarative Agents](https://www.youtube.com/watch?v=JihSOv0fn9c)
+- Sep 28, 2026 - [Evaluate Your Microsoft 365 Copilot Agent Options: SharePoint, Agent Builder, Copilot Studio &amp; DAs](https://www.youtube.com/watch?v=tCDPgK1TA4w)<!-- VOITANOSYOUTUBE-POST-LIST:END -->
