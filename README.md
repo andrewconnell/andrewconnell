@@ -2,13 +2,13 @@
 
 I'm a Principal Software Engineer at [AvePoint](https://www.avepoint.com), where I focus on agentic engineering: using AI to build and ship product to market with more velocity than traditional development allows. I'm a [23-year recipient of Microsoft's MVP Award](https://andrewconnell.social/mvp) and, for the past two decades, have specialized in the Microsoft 365 Developer and Microsoft Azure ecosystems.
 
-In 2016, I founded [Voitanos](https://www.voitanos.io), a training platform that has helped thousands of developers become experts in Microsoft 365 through live workshops, on-demand video courses, and a newsletter with over 22,000 subscribers. *Voitanos will close on October 1, 2026, following my move to join AvePoint in May 2026.*
+In 2016, I founded Voitanos, a training company that helped thousands of developers become experts in Microsoft 365 through live workshops, on-demand video courses, and a newsletter with over 22,000 subscribers. I closed Voitanos in 2026 after joining AvePoint, and its courses now live on [my site](https://www.andrewconnell.com/courses/) and [YouTube](https://andrewconnell.social/youtube).
 
 I continue to write, speak at conferences, and share what I'm learning at [https://www.andrewconnell.com](https://www.andrewconnell.com).
 
 I live with my wife & two kids in Florida.
 
-[![](./images/mail.svg)](https://newsletter.voitanos.io)
+[![](./images/mail.svg)](https://www.andrewconnell.com/newsletter/)
 [![](./images/linkedin.svg)](https://andrewconnell.social/linkedin)
 [![](./images/youtube.svg)](https://andrewconnell.social/youtube)
 [![](./images/instagram.svg)](https://andrewconnell.social/instagram)
