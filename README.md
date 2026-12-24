@@ -19,11 +19,11 @@ I live with my wife & two kids in Florida.
 
 ## 📘 Latest articles from [my site](https://www.andrewconnell.com/)
 <!-- MYBLOG-POST-LIST:START -->
-- Jun 1, 2026 - [Join Me @ ESPC in Amsterdam in DEC 2026 - M365 Copilot Dev](https://www.voitanos.io/blog/joinme-espc-amsterdam-2026/?utm_medium=rss&utm_source=andrewconnell.com)
-- May 23, 2026 - [Join me - TechCon365 - Seattle, August 2026 for Microsoft 365 Copilot &amp; AI Dev](https://www.voitanos.io/blog/joinme-techcon365-seattle-2026/?utm_medium=rss&utm_source=andrewconnell.com)
-- Mar 9, 2026 - [25 Years of SharePoint: A Developer&#39;s Reflections on Building a Career on One Platform](https://www.voitanos.io/blog/sharepoint-developer-career-25-years/?utm_medium=rss&utm_source=andrewconnell.com)
-- Mar 9, 2026 - [Why You Should Create Custom Agents for M365 Copilot](https://www.voitanos.io/blog/microsoft-365-copilot-why-you-should-create-agents/?utm_medium=rss&utm_source=andrewconnell.com)
-- Mar 4, 2026 - [Join me - AgentCon NYC - March 9, 2026 - M365 Copilot Agent Options](https://www.voitanos.io/blog/joinme-agentcon-newyork-2026/?utm_medium=rss&utm_source=andrewconnell.com)<!-- MYBLOG-POST-LIST:END -->
+- Dec 24, 2026 - [The infrastructure as code behind my &quot;static&quot; website](https://www.andrewconnell.com/articles/infrastructure-as-code-personal-website/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 23, 2026 - [Tokens to burn? Have Claude &amp; Fable audit your codebase!](https://www.andrewconnell.com/articles/claude-code-site-audit/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 22, 2026 - [From a script in my site&#39;s repo to the GitHub Marketplace in nine days](https://www.andrewconnell.com/articles/dns-as-code-cloudflare-zonekeeper/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 14, 2026 - [I built Entra External ID sign-in, deployed it, and deleted it](https://www.andrewconnell.com/articles/replacing-entra-external-id-self-hosted-sign-in/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 14, 2026 - [Comments on a static Hugo site without a third-party embed](https://www.andrewconnell.com/articles/comments-on-a-static-hugo-site/?utm_medium=rss&utm_source=andrewconnell.com)<!-- MYBLOG-POST-LIST:END -->
 
 ## 📺 Latest videos from [my YouTube channel](https://www.youtube.com/@andrew_connell)
 <!-- VOITANOSYOUTUBE-POST-LIST:START -->
