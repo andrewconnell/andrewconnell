@@ -19,11 +19,11 @@ I live with my wife & two kids in Florida.
 
 ## 📘 Latest articles from [my site](https://www.andrewconnell.com/)
 <!-- MYBLOG-POST-LIST:START -->
+- Dec 28, 2026 - [Test and deploy SPFx Copilot UX components for a declarative agent](https://www.andrewconnell.com/articles/microsoft-365-copilot-spfx-copilot-ux-03-test-deploy/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 28, 2026 - [Build SPFx Copilot UX components and package a declarative agent](https://www.andrewconnell.com/articles/microsoft-365-copilot-spfx-copilot-ux-02-build-components-agent/?utm_medium=rss&utm_source=andrewconnell.com)
+- Dec 28, 2026 - [What are SPFx Copilot UX components? Interactive UI in Copilot chat](https://www.andrewconnell.com/articles/microsoft-365-copilot-spfx-copilot-ux-01-what-spfx-does-for-you/?utm_medium=rss&utm_source=andrewconnell.com)
 - Dec 24, 2026 - [The infrastructure as code behind my &quot;static&quot; website](https://www.andrewconnell.com/articles/infrastructure-as-code-personal-website/?utm_medium=rss&utm_source=andrewconnell.com)
-- Dec 23, 2026 - [Tokens to burn? Have Claude &amp; Fable audit your codebase!](https://www.andrewconnell.com/articles/claude-code-site-audit/?utm_medium=rss&utm_source=andrewconnell.com)
-- Dec 22, 2026 - [From a script in my site&#39;s repo to the GitHub Marketplace in nine days](https://www.andrewconnell.com/articles/dns-as-code-cloudflare-zonekeeper/?utm_medium=rss&utm_source=andrewconnell.com)
-- Dec 14, 2026 - [I built Entra External ID sign-in, deployed it, and deleted it](https://www.andrewconnell.com/articles/replacing-entra-external-id-self-hosted-sign-in/?utm_medium=rss&utm_source=andrewconnell.com)
-- Dec 14, 2026 - [Comments on a static Hugo site without a third-party embed](https://www.andrewconnell.com/articles/comments-on-a-static-hugo-site/?utm_medium=rss&utm_source=andrewconnell.com)<!-- MYBLOG-POST-LIST:END -->
+- Dec 23, 2026 - [Tokens to burn? Have Claude &amp; Fable audit your codebase!](https://www.andrewconnell.com/articles/claude-code-site-audit/?utm_medium=rss&utm_source=andrewconnell.com)<!-- MYBLOG-POST-LIST:END -->
 
 ## 📺 Latest videos from [my YouTube channel](https://www.youtube.com/@andrew_connell)
 <!-- VOITANOSYOUTUBE-POST-LIST:START -->
